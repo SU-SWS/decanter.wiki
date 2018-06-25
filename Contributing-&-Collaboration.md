@@ -155,6 +155,27 @@ cutting new releases.
 4. Ensure all documentation and commenting is in place.
 5. Squash and merge using command line or Github's merge button.
 
+### Definition of Done
+
+* Semantic markup
+* Accessible WCAG 2.0 AA (Wave, Voice Over, Keyboard Navigation)
+* Responsive (each breakpoint)
+* Mobile friendly (user experience) no hovers vs taps
+* Works without javascript (good enough state)
+* SASS markup validates with linters
+* Pull request submitted.
+* Code reviewed for formatting, style, and errors (1 or more developers).
+* Code approved and merged into the main branch of theme/module.
+
+Supports browsers: 
+* IE 11
+* EDGE
+* Chrome ( < 2 latest versions) Win + OSx
+* FireFox ( < 2 latest versions) Win + OSx
+* Safari ( < 2 latest versions) Win + OSx
+* iOS (iphone and tablet)
+* Android (android browser and chrome) (phone and tablet)
+
 ### Releasing a new version
 
 1. Include all new functional changes in the CHANGELOG.
