@@ -168,12 +168,12 @@ cutting new releases.
 * Code approved and merged into the main branch of theme/module.
 
 Supports browsers: 
-* IE 11
-* EDGE
+* IE 11 ( check clients analytics )
+* EDGE ( < 2 latest versions) Win
 * Chrome ( < 2 latest versions) Win + OSx
 * FireFox ( < 2 latest versions) Win + OSx
 * Safari ( < 2 latest versions) Win + OSx
-* iOS (iphone and tablet)
+* iOS Safari (iphone and tablet)
 * Android (android browser and chrome) (phone and tablet)
 
 ### Releasing a new version
