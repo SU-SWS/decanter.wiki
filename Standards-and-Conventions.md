@@ -1,5 +1,22 @@
 # Development Standards
 
+
+## Variable Names
+- No global prefix
+
+## Mixins
+- No global prefix
+
+## CSS Class names
+- Use a `su-` global prefix.
+
+
+
+
+
+
+
+
 ### TODO
 
 
