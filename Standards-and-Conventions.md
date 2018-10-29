@@ -11,8 +11,11 @@
 - Use a `su-` global prefix.
 
 ## Twig template comments
+Add to the top of each twig file
+Include a short description
+Include a long description
+Include details on each available parameter
 
-eg:
 ```
 {#
 /**
