@@ -10,7 +10,7 @@
 ## CSS Class names
 - Use a `su-` global prefix.
 
-# Twig template comments
+## Twig template comments
 
 eg:
 ```
