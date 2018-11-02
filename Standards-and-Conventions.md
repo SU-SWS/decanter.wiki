@@ -6,6 +6,7 @@
 
 ## Mixins
 - No global prefix
+- Each should be in its own file
 
 ## CSS Class names
 - Use a `su-` global prefix.
