@@ -9,6 +9,6 @@ To-do
 ## Package Managers
 
 * NPM - Yes
-* Composer - Yes
+* Composer - Soon
 * Bower - No
 * Yarn - No
