@@ -19,7 +19,15 @@ http://adobe-accessibility.github.io/Accessible-Mega-Menu/
 
 ### Research
 
-### WAI-ARIA Roles, States, and Properties
+### WAI-ARIA Landmark, Roles, States, and Properties
+
+From https://www.w3.org/TR/wai-aria-practices/#aria_lh_navigation:
+Navigation landmarks provide a way to identify groups (e.g. lists) of links that are intended to be used for website or page content navigation.
+
+Techniques we use:
+* Use the HTML5 `<nav>` element to define a navigation landmark.
+* Since there might be more than one navigation landmarks on a site, we add a unique label using `aria-label="main menu"` to inside the `<nav>` tag of our component.
 
 ### Keyboard Behaviors
+
 
