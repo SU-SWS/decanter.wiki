@@ -1,3 +1,14 @@
 This project conforms to level AA WCAG 2.0 standards as required by the university's accessibility policy. For more information on the policy please visit: https://ucomm.stanford.edu/policies/accessibility-policy.html.
 
 If you have found an accessibility error or have a suggestion please create a ticket. 
+
+## Accessible Site Navigation
+
+While many resources exist today on building an accessible website navigation menu, the truth is that there is still no perfection solution out there. In fact, one can often find conflicting ideas on this topic which can cause great confusion for developers. For example, developers might try to follow [W3C's "WAI-ARIA Authoring Practices"](https://www.w3.org/TR/wai-aria-practices/) when building their site navigations without knowing that the guidelines under "Menu and Menu Bar" and "Menu Button" are in fact meant for application menus (e.g., menu for Microsoft Word) and not website navigation menus (source: Jiatyan Chen, Online Accessibility Program Manager at Stanford University Communications).
+
+The Main Navigation component in Decanter was designed and built to be accessible. It supports users who use screen readers and keyboard (instead of mouse) to navigate a website. Since there is no perfect "model" site navigation out there, we had to come up with a logical solution that best meets our needs and our users' needs. We are documenting the research we did on this topic and the properties and behavior of this component below.
+
+### WAI-ARIA Roles, States, and Properties
+
+### Keyboard Behaviors
+
