@@ -27,6 +27,7 @@ Navigation landmarks provide a way to identify groups (e.g. lists) of links that
 ### Landmark
 * Use the HTML5 `<nav>` element to define a navigation landmark.
 * Since there might be more than one navigation landmarks on a site, we add a unique label using `aria-label="main menu"` to inside the `<nav>` tag of our component.
+* Note: Do not use the landmark role as part of the label. For example, a navigation landmark with a label "Main Navigation" will be announced by a screen reader as "Main Navigation Navigation". The label should simply be "Main".
 
 ## Keyboard Behaviors
 
