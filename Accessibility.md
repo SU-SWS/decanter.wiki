@@ -2,13 +2,13 @@ This project conforms to level AA WCAG 2.0 standards as required by the universi
 
 If you have found an accessibility error or have a suggestion please create a ticket. 
 
-## Accessible Site Navigation
+# Accessible Site Navigation
 
 While many resources exist today on building an accessible website navigation menu, the truth is that there is still no perfection solution out there. In fact, one can often find conflicting ideas on this topic which can cause great confusion for developers. For example, developers might try to follow [W3C's "WAI-ARIA Authoring Practices"](https://www.w3.org/TR/wai-aria-practices/) when building their site navigations without knowing that the guidelines under ["Menu or Menu Bar"](https://www.w3.org/TR/wai-aria-practices/#menu) and ["Menu Button"](https://www.w3.org/TR/wai-aria-practices/#menubutton) are in fact meant for application menus (e.g., menu for Microsoft Word) and not website navigation menus (source: Jiatyan Chen, Online Accessibility Program Manager at Stanford University Communications).
 
 When designing and building the Main Navigation component in Decanter, we want it to be accessible - it should support users who use screen readers and keyboards (instead of a mouse) to navigate a website. Since there is no perfect "model" site navigation out there, we had to come up with a logical solution that best meets our needs and our users' needs. We are documenting the research we did on this topic and the properties and behavior of this component below.
 
-### Resources
+## Resources
 * https://www.levelaccess.com/challenges-mega-menus-standard-menus-make-accessible/
 * https://www.w3.org/TR/wai-aria-practices/
 * https://a11y-style-guide.com/style-guide/section-navigation.html
@@ -17,17 +17,17 @@ http://adobe-accessibility.github.io/Accessible-Mega-Menu/
 * https://www.marcozehe.de/2018/09/22/wai-aria-menus-and-why-you-should-generally-avoid-using-them/
 * https://identity.stanford.edu/
 
-### Research
+## Research
 
-### WAI-ARIA Landmark, Roles, States, and Properties
+## WAI-ARIA Landmark, Roles, States, and Properties
 
 From https://www.w3.org/TR/wai-aria-practices/#aria_lh_navigation:
 Navigation landmarks provide a way to identify groups (e.g. lists) of links that are intended to be used for website or page content navigation.
 
-Techniques we use:
+### Landmark
 * Use the HTML5 `<nav>` element to define a navigation landmark.
 * Since there might be more than one navigation landmarks on a site, we add a unique label using `aria-label="main menu"` to inside the `<nav>` tag of our component.
 
-### Keyboard Behaviors
+## Keyboard Behaviors
 
 
