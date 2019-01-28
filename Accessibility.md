@@ -9,12 +9,13 @@ While many resources exist today on building an accessible website navigation me
 When designing and building the Main Navigation component in Decanter, we want it to be accessible - it should support users who use screen readers and keyboards (instead of a mouse) to navigate a website. Since there is no perfect "model" site navigation out there, we had to come up with a logical solution that best meets our needs and our users' needs. We are documenting the research we did on this topic and the properties and behavior of this component below.
 
 ### Resources
-* https://www.w3.org/TR/wai-aria-practices/
 * https://www.levelaccess.com/challenges-mega-menus-standard-menus-make-accessible/
+* https://www.w3.org/TR/wai-aria-practices/
 * https://a11y-style-guide.com/style-guide/section-navigation.html
 http://adobe-accessibility.github.io/Accessible-Mega-Menu/
 * https://inclusive-components.design/menus-menu-buttons/
 * https://www.marcozehe.de/2018/09/22/wai-aria-menus-and-why-you-should-generally-avoid-using-them/
+* https://identity.stanford.edu/
 
 ### WAI-ARIA Roles, States, and Properties
 
