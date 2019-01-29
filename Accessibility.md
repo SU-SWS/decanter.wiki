@@ -24,13 +24,14 @@ http://adobe-accessibility.github.io/Accessible-Mega-Menu/
 From https://www.w3.org/TR/wai-aria-practices/#aria_lh_navigation:
 Navigation landmarks provide a way to identify groups (e.g. lists) of links that are intended to be used for website or page content navigation.
 
-### Navigation Landmark
+### Main Menu
 * Use the HTML5 `<nav>` element to define a navigation landmark.
 * Since there might be more than one navigation landmarks on a site (e.g., footer nav or sidebar nav), we add a unique label using `aria-label="main"` inside the `<nav>` tag of the Main Navigation component.
-* Note: Do not use the landmark role as part of the label. For example, a navigation landmark with a label "Main Navigation" will be announced by a screen reader as "Main Navigation Navigation". The label should simply be "Main".
+* Note: Do not use the landmark role as part of the aria-label. For example, a navigation landmark with a label "Main Navigation" will be announced by a screen reader as "Main Navigation Navigation".
 
 ### Menu Button
 * For browser width < MD breakpoint, a menu button (HTML `<button>` element) is used to toggle the display of the main nav.
+* Menu button has attribute `aria-haspopup` set to `true`. We choose to set the value to true instead of menu since the menu role in WAI-ARIA terms has very strict definition and cannot include anything other than elements with roles `menuitem`, `menuitemcheckbox` (menu check boxes) or `menuitemradio` (menu radio buttons). Since we have a search bar in one variants of our component, we choose to use `aria-haspopup="true"` instead of `aria-haspopup="menu"`.
 
 
 ## Keyboard Behaviors
