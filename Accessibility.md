@@ -12,9 +12,10 @@ When designing and building the Main Navigation component in Decanter, we want i
 * https://www.levelaccess.com/challenges-mega-menus-standard-menus-make-accessible/
 * https://www.w3.org/TR/wai-aria-practices/
 * https://a11y-style-guide.com/style-guide/section-navigation.html
-http://adobe-accessibility.github.io/Accessible-Mega-Menu/
+* http://adobe-accessibility.github.io/Accessible-Mega-Menu/
 * https://inclusive-components.design/menus-menu-buttons/
 * https://www.marcozehe.de/2018/09/22/wai-aria-menus-and-why-you-should-generally-avoid-using-them/
+* http://adrianroselli.com/2017/10/dont-use-aria-menu-roles-for-site-nav.html
 * https://identity.stanford.edu/
 
 ## Research
