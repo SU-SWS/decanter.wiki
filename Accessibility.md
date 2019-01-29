@@ -25,7 +25,7 @@ From https://www.w3.org/TR/wai-aria-practices/#aria_lh_navigation:
 Navigation landmarks provide a way to identify groups (e.g. lists) of links that are intended to be used for website or page content navigation.
 
 ### Main Menu
-* Use the semantic HTML5 `<nav>` element to define a navigation landmark. There is no need for a ARIA `role="navigation" `attribute since <nav> already communicates that this component has a role of navigation. It is preferable for developers to use semantic HTML element over using ARIA attributes whenever possible.
+* Use the semantic HTML5 `<nav>` element to define a navigation landmark. There is no need for a ARIA `role="navigation"` attribute since `<nav>` already communicates that this component has a role of navigation. It is preferable for developers to use semantic HTML element over using ARIA attributes whenever possible.
 * Since there might be more than one navigation landmarks on a site (e.g., footer nav or sidebar nav), we add a unique label using `aria-label="main"` inside the `<nav>` tag of the Main Navigation component.
 * Note: Do not use the landmark role as part of the aria-label. For example, a navigation landmark with a label "Main Navigation" will be announced by a screen reader as "Main Navigation Navigation".
 
