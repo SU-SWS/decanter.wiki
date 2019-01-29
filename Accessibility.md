@@ -4,9 +4,9 @@ If you have found an accessibility error or have a suggestion please create a ti
 
 # Accessible Site Navigation
 
-While many resources exist today on building an accessible website navigation menu, the truth is that there is still no perfection solution out there. In fact, one can often find conflicting ideas on this topic which can cause great confusion for developers. For example, developers might try to follow [W3C's "WAI-ARIA Authoring Practices"](https://www.w3.org/TR/wai-aria-practices/) when building their site navigations without knowing that the guidelines under ["Menu or Menu Bar"](https://www.w3.org/TR/wai-aria-practices/#menu) and ["Menu Button"](https://www.w3.org/TR/wai-aria-practices/#menubutton) are in fact meant for desktop application menus (e.g., menu for Microsoft Word) and not website navigation menus (source: Jiatyan Chen, Online Accessibility Program Manager at Stanford University Communications).
+While many resources exist today on building an accessible website navigation menu, the truth is that there is still no perfection solution out there. In fact, one can often find conflicting ideas on this topic which can cause great confusion for developers. For example, developers might try to follow [W3C's "WAI-ARIA Authoring Practices"](https://www.w3.org/TR/wai-aria-practices/) when building their site navigations without knowing that the guidelines under ["Menu or Menu Bar"](https://www.w3.org/TR/wai-aria-practices/#menu) and ["Menu Button"](https://www.w3.org/TR/wai-aria-practices/#menubutton) are in fact meant for desktop web application menus and not website navigation menus (source: Jiatyan Chen, Online Accessibility Program Manager at Stanford University Communications).
 
-When designing and building the Main Navigation component in Decanter, we want it to be accessible - it should support users (visual impaired or motor impaired) who use screen readers and keyboards to navigate a website. Since there is no perfect "model" accessible site navigation out there, we had to come up with a logical solution that best meets our needs and our users' needs. We are documenting the research we did on this topic and the properties and behavior of this component below.
+When designing and building the Main Navigation component in Decanter, we want it to be accessible - it should support users (visual impaired or motor impaired) who use screen readers and/or keyboards to navigate websites. Since there is no perfect "model" accessible site navigation out there, we had to come up with a logical solution that best meets our needs and our users' needs. We are documenting the research we did on this topic and the properties and behavior of this component below.
 
 ## Resources
 * https://www.levelaccess.com/challenges-mega-menus-standard-menus-make-accessible/
@@ -18,6 +18,7 @@ http://adobe-accessibility.github.io/Accessible-Mega-Menu/
 * https://identity.stanford.edu/
 
 ## Research
+
 
 ## WAI-ARIA Landmark, Roles, States, and Properties
 
@@ -31,8 +32,9 @@ Navigation landmarks provide a way to identify groups (e.g. lists) of links that
 
 ### Menu Button (XS, SM & MD breakpoints)
 * For browser width < MD breakpoint, a menu button (HTML `<button>` element) is used to toggle the display of the main nav.
+* We put the menu button inside the `<nav>` element since some assistive technologies allow users to skip to `<nav>` landmarks. We do not want the `<nav>` element to be completely empty when the menu is not expanded.
 * We chose not to give the menu button an `aria-haspopup` attribute. When `aria-haspopup` is true, it implies that the pop up item is an ARIA menu, which has very strict specifications and cannot include anything other than elements with roles `menuitem`, `menuitemcheckbox` (menu check boxes) or `menuitemradio` (menu radio buttons). Since we have a search bar in one variants of our component, we choose to omit this attribute.
-* When the main menu is hidden, the menu button has `aria-expanded` set to `false` which communicates to the screen reader that there is hidden content. When the button is activated, `aria-expanded` is set to `true` to communicate the change of state. 
+* When the main menu is hidden, the menu button has `aria-expanded` set to `false` which communicates to the screen reader that there is hidden content. When the button is activated, `aria-expanded` is set to `true` to communicate the change of state.
 
 ## Keyboard Behaviors
 
