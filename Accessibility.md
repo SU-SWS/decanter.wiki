@@ -19,7 +19,7 @@ When designing and building the Main Navigation component in Decanter, we want i
 * https://identity.stanford.edu/
 
 ## Research
-There are mainly two ways of handling accessible website navigation with drop down menus out there. One involves the use of ARIA roles `menu`, `menubar`, `menuitem` and one without.
+There are mainly two ways of handling accessible website navigation with drop down menus out there. One involves the use of ARIA roles `menu`, `menubar`, `menuitem` and one without. During our search for a good example solution, we found that the majority of existing ARIA menus were incorrectly implemented.
 
 ## WAI-ARIA Landmark, Roles, States, and Properties
 
