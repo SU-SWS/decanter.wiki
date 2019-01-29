@@ -18,7 +18,7 @@ http://adobe-accessibility.github.io/Accessible-Mega-Menu/
 * https://identity.stanford.edu/
 
 ## Research
-
+There are mainly two ways of handling website navigation with drop down menus out there. One involves the use of ARIA roles `menu`, `menubar`, `menuitem` and one without.
 
 ## WAI-ARIA Landmark, Roles, States, and Properties
 
