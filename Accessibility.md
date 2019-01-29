@@ -32,7 +32,7 @@ Navigation landmarks provide a way to identify groups (e.g. lists) of links that
 ### Menu Button (XS, SM & MD breakpoints)
 * For browser width < MD breakpoint, a menu button (HTML `<button>` element) is used to toggle the display of the main nav.
 * We chose not to give the menu button an `aria-haspopup` attribute. When `aria-haspopup` is true, it implies that the pop up item is an ARIA menu, which has very strict specifications and cannot include anything other than elements with roles `menuitem`, `menuitemcheckbox` (menu check boxes) or `menuitemradio` (menu radio buttons). Since we have a search bar in one variants of our component, we choose to omit this attribute.
-* When the main menu is hidden, the menu button has `aria-expanded` set to `false` which communicates to the screen reader that there is hidden content. When the button is activated, `aria-expanded` is set to `true`. 
+* When the main menu is hidden, the menu button has `aria-expanded` set to `false` which communicates to the screen reader that there is hidden content. When the button is activated, `aria-expanded` is set to `true` to communicate the change of state. 
 
 ## Keyboard Behaviors
 
