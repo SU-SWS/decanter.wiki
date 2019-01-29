@@ -4,9 +4,9 @@ If you have found an accessibility error or have a suggestion please create a ti
 
 # Accessible Site Navigation
 
-While many resources exist today on building an accessible website navigation menu, the truth is that there is still no perfection solution out there. In fact, one can often find conflicting ideas on this topic which can cause great confusion for developers. For example, developers might try to follow [W3C's "WAI-ARIA Authoring Practices"](https://www.w3.org/TR/wai-aria-practices/) when building their site navigations without knowing that the guidelines under ["Menu or Menu Bar"](https://www.w3.org/TR/wai-aria-practices/#menu) and ["Menu Button"](https://www.w3.org/TR/wai-aria-practices/#menubutton) are in fact meant for application menus (e.g., menu for Microsoft Word) and not website navigation menus (source: Jiatyan Chen, Online Accessibility Program Manager at Stanford University Communications).
+While many resources exist today on building an accessible website navigation menu, the truth is that there is still no perfection solution out there. In fact, one can often find conflicting ideas on this topic which can cause great confusion for developers. For example, developers might try to follow [W3C's "WAI-ARIA Authoring Practices"](https://www.w3.org/TR/wai-aria-practices/) when building their site navigations without knowing that the guidelines under ["Menu or Menu Bar"](https://www.w3.org/TR/wai-aria-practices/#menu) and ["Menu Button"](https://www.w3.org/TR/wai-aria-practices/#menubutton) are in fact meant for desktop application menus (e.g., menu for Microsoft Word) and not website navigation menus (source: Jiatyan Chen, Online Accessibility Program Manager at Stanford University Communications).
 
-When designing and building the Main Navigation component in Decanter, we want it to be accessible - it should support users who use screen readers and keyboards (instead of a mouse) to navigate a website. Since there is no perfect "model" site navigation out there, we had to come up with a logical solution that best meets our needs and our users' needs. We are documenting the research we did on this topic and the properties and behavior of this component below.
+When designing and building the Main Navigation component in Decanter, we want it to be accessible - it should support users (visual impaired or motor impaired) who use screen readers and keyboards to navigate a website. Since there is no perfect "model" accessible site navigation out there, we had to come up with a logical solution that best meets our needs and our users' needs. We are documenting the research we did on this topic and the properties and behavior of this component below.
 
 ## Resources
 * https://www.levelaccess.com/challenges-mega-menus-standard-menus-make-accessible/
@@ -25,7 +25,7 @@ From https://www.w3.org/TR/wai-aria-practices/#aria_lh_navigation:
 Navigation landmarks provide a way to identify groups (e.g. lists) of links that are intended to be used for website or page content navigation.
 
 ### Main Menu
-* Use the semantic HTML5 `<nav>` element to define a navigation landmark. There is no need for a ARIA `role="navigation" `attribute since <nav> already communicates that this component has a role of navigation. 
+* Use the semantic HTML5 `<nav>` element to define a navigation landmark. There is no need for a ARIA `role="navigation" `attribute since <nav> already communicates that this component has a role of navigation. It is preferable for developers to use semantic HTML element over using ARIA attributes whenever possible.
 * Since there might be more than one navigation landmarks on a site (e.g., footer nav or sidebar nav), we add a unique label using `aria-label="main"` inside the `<nav>` tag of the Main Navigation component.
 * Note: Do not use the landmark role as part of the aria-label. For example, a navigation landmark with a label "Main Navigation" will be announced by a screen reader as "Main Navigation Navigation".
 
@@ -33,7 +33,6 @@ Navigation landmarks provide a way to identify groups (e.g. lists) of links that
 * For browser width < MD breakpoint, a menu button (HTML `<button>` element) is used to toggle the display of the main nav.
 * We chose not to give the menu button an `aria-haspopup` attribute. When `aria-haspopup` is true, it implies that the pop up item is an ARIA menu, which has very strict specifications and cannot include anything other than elements with roles `menuitem`, `menuitemcheckbox` (menu check boxes) or `menuitemradio` (menu radio buttons). Since we have a search bar in one variants of our component, we choose to omit this attribute.
 * When the main menu is hidden, the menu button has `aria-expanded` set to `false`. When the button is activated, `aria-expanded` is set to `true`.
-
 
 ## Keyboard Behaviors
 
