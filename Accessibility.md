@@ -31,7 +31,7 @@ Navigation landmarks provide a way to identify groups (e.g. lists) of links that
 
 ### Menu Button (XS, SM & MD breakpoints)
 * For browser width < MD breakpoint, a menu button (HTML `<button>` element) is used to toggle the display of the main nav.
-* Menu button has attribute `aria-haspopup` set to `true`. The `menu` role in WAI-ARIA terms has very strict definition and cannot include anything other than elements with roles `menuitem`, `menuitemcheckbox` (menu check boxes) or `menuitemradio` (menu radio buttons). Since we have a search bar in one variants of our component, we choose to use `aria-haspopup="true"` instead of `aria-haspopup="menu"`.
+* We chose not to give the menu button an `aria-haspopup` attribute. When `aria-haspopup` is true, it implies that the pop up item is an ARIA menu, which has very strict specifications and cannot include anything other than elements with roles `menuitem`, `menuitemcheckbox` (menu check boxes) or `menuitemradio` (menu radio buttons). Since we have a search bar in one variants of our component, we choose to omit this attribute.
 * When the main menu is hidden, the menu button has `aria-expanded` set to `false`. When the button is activated, `aria-expanded` is set to `true`.
 
 
