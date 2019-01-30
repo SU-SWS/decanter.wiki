@@ -21,10 +21,10 @@ When designing and building the Main Navigation component in Decanter, we want i
 ## Research
 There are mainly two ways of handling accessible website navigation with drop down menus out there currently:
 
-1. Involves the use of ARIA attributes that communicate to assistive technologies that the component is an application menu, eg, the ARIA roles `menu`, `menubar`, `menuitem` and the use of `aria-haspopup`. We will refer to this type of menus as "ARIA menus".
+1. Involves the use of ARIA attributes that communicate to assistive technologies (AT) that the component is an application menu, eg, the ARIA roles `menu`, `menubar`, `menuitem` and the use of `aria-haspopup`. We will refer to this type of menus as "ARIA menus".
 2. Does not involve the use of above ARIA attributes, but could have usage of other ARIA attributes such as `aria-expanded` which do not necessarily convey that the component is an application menu.
 
-To create an actual usable ARIA menu (method #1), developers must follow very restrictive guidelines under ["Menu or Menu Bar"](https://www.w3.org/TR/wai-aria-practices/#menu). One cannot simply follow most of the guidelines and make a few exceptions. An ARIA menu can only include elements with roles `menuitem`, `menuitemcheckbox` (menu check boxes) or `menuitemradio` (menu radio buttons). If one choose to include something different, e.g., a search box, the menu is no longer a true ARIA menu and would cause issues for assistive technologies and making it unusable.
+To create an actual usable ARIA menu (method #1), developers must follow very restrictive guidelines under ["Menu or Menu Bar"](https://www.w3.org/TR/wai-aria-practices/#menu). One cannot simply follow most of the guidelines and make a few exceptions. An ARIA menu can only include elements with roles `menuitem`, `menuitemcheckbox` (menu check boxes) or `menuitemradio` (menu radio buttons). If one choose to include something different, e.g., a search box, the menu is no longer a true ARIA menu and would cause issues for AT and making it unusable.
 
 During our search for a good example solution, we found that the majority of existing ARIA menus were incorrectly implemented, including the widely used Bootstrap 2 drop down menu which was then adopted, with or without modifications, by many developers.
 
@@ -37,7 +37,7 @@ During our search for a good example solution, we found that the majority of exi
 
 ### Menu Button (XS, SM & MD breakpoints)
 * For browser width at max MD breakpoint or smaller, a menu button (HTML `<button>` element) is used to toggle the display of the main menu.
-* We put the menu button inside the `<nav>` element since some assistive technologies allow users to skip to `<nav>` landmarks. We do not want the `<nav>` element to be completely empty when the menu is not expanded.
+* We put the menu button inside the `<nav>` element since some AT allow users to skip to `<nav>` landmarks. We do not want the `<nav>` element to be completely empty when the menu is not expanded.
 * We chose not to give the menu button an `aria-haspopup` attribute. When an `aria-haspopup` attribute is present, it is implied that the pop up item is an ARIA menu, which has very strict specifications and easily become unusable if it deviates from specifications even slightly. Since we have a search bar in one variants of our component, we choose to omit this attribute.
 * When the main menu is hidden, the menu button has `aria-expanded` set to `false` which communicates to the screen reader that there is hidden content. When the button is activated, `aria-expanded` is set to `true` to communicate the change of state.
 
