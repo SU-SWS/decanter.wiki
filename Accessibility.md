@@ -21,7 +21,7 @@ When designing and building the Main Navigation component in Decanter, we want i
 ## Research
 There are mainly two ways of handling accessible website navigation with drop down menus out there currently:
 
-1. Involves the use of ARIA attributes that communicate to assistive technologies that the component is an application menu, eg, the ARIA roles `menu`, `menubar`, `menuitem` and the use of `aria-haspopup`. We will refer to menus built using this method as "ARIA menus".
+1. Involves the use of ARIA attributes that communicate to assistive technologies that the component is an application menu, eg, the ARIA roles `menu`, `menubar`, `menuitem` and the use of `aria-haspopup`. We will refer to this type of menus as "ARIA menus".
 2. Does not involve the use of above ARIA attributes, but could have usage of other ARIA attributes such as `aria-expanded` which do not necessarily convey that the component is an application menu.
 
 To create an actual usable ARIA menu (method #1), developers must follow very restrictive guidelines under ["Menu or Menu Bar"](https://www.w3.org/TR/wai-aria-practices/#menu). One cannot simply follow most of the guidelines and make a few exceptions. An ARIA menu can only include elements with roles `menuitem`, `menuitemcheckbox` (menu check boxes) or `menuitemradio` (menu radio buttons). If one choose to include something different, e.g., a search box, the menu is no longer a true ARIA menu and would cause issues for assistive technologies and making it unusable.
