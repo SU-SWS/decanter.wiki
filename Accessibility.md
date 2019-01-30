@@ -2,7 +2,7 @@ This project conforms to level AA WCAG 2.0 standards as required by the universi
 
 If you have found an accessibility error or have a suggestion please create a ticket. 
 
-# Accessible Site Navigation
+# Accessible Site Navigation (WIP)
 
 While many resources exist today on building an accessible website navigation menu, the truth is that there is still no perfect solution out there. In fact, one can often find conflicting ideas on this topic which can cause great confusion for developers. For example, developers might try to follow [W3C's "WAI-ARIA Authoring Practices"](https://www.w3.org/TR/wai-aria-practices/) when building their site navigations without knowing that the guidelines under ["Menu or Menu Bar"](https://www.w3.org/TR/wai-aria-practices/#menu) and ["Menu Button"](https://www.w3.org/TR/wai-aria-practices/#menubutton) are in fact meant for desktop web application menus and not website navigation menus (source: Jiatyan Chen, Online Accessibility Program Manager at Stanford University Communications).
 
