@@ -65,3 +65,8 @@ Due to the of the restrictive nature of ARIA menus, we choose to not go with tha
 * On the desktop menu, while on a top level parent link (has subnav), hitting the `Down Arrow` will open the subnav and place focus on the first subnav link.
 * On the desktop menu, while on a subnav link, hitting the `Down Arrow` will move focus to the next subnav link. If on the last subnav link, hitting the `Down Arrow` will bring the focus back to the first subnav link.
 * On the mobile menu, hitting the `Down Arrow` will move focus to the next same-level link. If on the last link on a level, hitting the `Down Arrow` will bring the focus back to the first link on the same level.
+
+### Right Arrow
+* On the desktop menu, while on a top level link, hitting the `Right Arrow` will move focus to the next top level link.
+* If on the last top level link, hitting the `Right Arrow` will move focus back to the first top level link.
+* While on a subnav link, hitting the Right Arrow will close the current subnav and move focus to the next top level link. If there is no next top level link (already the last top level link), it will move focus back to the first top level link.
