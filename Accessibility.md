@@ -45,10 +45,10 @@ Due to the of the restrictive nature of ARIA menus, we choose to implement our c
 
 ## Keyboard Behaviors
 ### Tab
-* While on top level link, hitting Tab/Shift-Tab will focus on the next/previous top level link.
-* While on second level link in the subnav, hitting Tab/Shift-Tab will focus on next/previous second level link. 
-* If on the last link in a second level subnav, hitting Tab will close the subnav and focus on the next top level link.
+* While on top level link, hitting `Tab/Shift-Tab` will focus on the next/previous top level link.
+* While on second level link in the subnav, hitting `Tab/Shift-Tab` will focus on next/previous second level link. 
+* If on the last link in a second level subnav, hitting `Tab` will close the subnav and focus on the next top level link.
 
 ### Spacebar/Enter
-* Hitting Spacebar/Enter on the mobile menu button will show the menu (and site-search on a variant) and place focus on the first top level menu link.
-* Hitting Spacebar/Enter on a top level parent link (has subnav) will open the subnav and place focus on the first subnav link.
+* Hitting `Spacebar/Enter` on the mobile menu button will show the menu (and site-search on a variant) and place focus on the first top level menu link.
+* Hitting `Spacebar/Enter` on a top level parent link (has subnav) will open the subnav and place focus on the first subnav link.
