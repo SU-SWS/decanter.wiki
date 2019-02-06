@@ -56,3 +56,7 @@ Due to the of the restrictive nature of ARIA menus, we choose to implement our c
 ### Escape
 * If a subnav is open and the focus is on the main nav element (any links or the menu button), hitting `Escape` closes the subnav.
 * If on mobile and no subnavs are open, if focus is on the main nav element, hitting `Escape` closes the mobile menu and return focus to the menu button.
+
+### Up Arrow
+* On the desktop menu, while on a subnav link, hitting the `Up Arrow` will move focus to the previous subnav link. If on the first subnav link, hitting the `Up Arrow` will bring the focus back to the last subnav link.
+* On the mobile menu, hitting the `Up Arrow` will move focus to the next same-level link. If on the first link on a level, hitting the `Up Arrow` will bring the focus back to the last same-level link.
