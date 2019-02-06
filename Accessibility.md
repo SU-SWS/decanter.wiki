@@ -44,7 +44,7 @@ Due to the of the restrictive nature of ARIA menus, we choose to not go with tha
 * If on the last link in a second level submenu, hitting `Tab` will close the submenu and focus on the next top level link.
 
 ### Spacebar/Enter
-* Hitting `Spacebar/Enter` on the mobile menu button will show the menu (and site-search on a variant) and place focus on the first top level menu link. Also, the menu button text is changed from "Menu" to "Close"
+* Hitting `Spacebar/Enter` on the mobile menu button will show the menu (and site-search on a variant) and place focus on the first top level menu link. Also, the menu button text is changed from "Menu" to "Close".
 * Hitting `Spacebar/Enter` on a parent link (has submenu) will open the submenu and place focus on the first submenu link.
 
 ### Escape
