@@ -46,40 +46,40 @@ Due to the of the restrictive nature of ARIA menus, we choose to not go with tha
 ## Keyboard Behaviors
 ### Tab
 * While on top level link, hitting `Tab/Shift-Tab` will focus on the next/previous top level link.
-* While on second level link in the subnav, hitting `Tab/Shift-Tab` will focus on next/previous second level link. 
-* If on the last link in a second level subnav, hitting `Tab` will close the subnav and focus on the next top level link.
+* While on second level link in the submenu, hitting `Tab/Shift-Tab` will focus on next/previous second level link. 
+* If on the last link in a second level submenu, hitting `Tab` will close the submenu and focus on the next top level link.
 
 ### Spacebar/Enter
 * Hitting `Spacebar/Enter` on the mobile menu button will show the menu (and site-search on a variant) and place focus on the first top level menu link.
-* Hitting `Spacebar/Enter` on a parent link (has subnav) will open the subnav and place focus on the first subnav link.
+* Hitting `Spacebar/Enter` on a parent link (has submenu) will open the submenu and place focus on the first submenu link.
 
 ### Escape
-* If a subnav is open and the focus is on the main nav element (any links or the menu button), hitting `Escape` closes the subnav.
-* If on mobile and no subnavs are open, if focus is on the main nav element, hitting `Escape` closes the mobile menu and return focus to the menu button.
+* If a submenu is open and the focus is on the main nav element (any links or the menu button), hitting `Escape` closes the submenu.
+* If on mobile and no submenus are open, if focus is on the main nav element, hitting `Escape` closes the mobile menu and return focus to the menu button.
 
 ### Up Arrow
-* On the desktop menu, while on a subnav link, hitting the `Up Arrow` will move focus to the previous subnav link. If on the first subnav link, hitting the `Up Arrow` will bring the focus back to the last subnav link.
+* On the desktop menu, while on a submenu link, hitting the `Up Arrow` will move focus to the previous submenu link. If on the first submenu link, hitting the `Up Arrow` will bring the focus back to the last submenu link.
 * On the mobile menu, hitting the `Up Arrow` will move focus to the next same-level link. If on the first link on a level, hitting the `Up Arrow` will bring the focus back to the last link on the same level.
 
 ### Down Arrow
-* On the desktop menu, while on a top level parent link (has subnav), hitting the `Down Arrow` will open the subnav and place focus on the first subnav link.
-* On the desktop menu, while on a subnav link, hitting the `Down Arrow` will move focus to the next subnav link. If on the last subnav link, hitting the `Down Arrow` will bring the focus back to the first subnav link.
+* On the desktop menu, while on a top level parent link (has submenu), hitting the `Down Arrow` will open the submenu and place focus on the first submenu link.
+* On the desktop menu, while on a submenu link, hitting the `Down Arrow` will move focus to the next submenu link. If on the last submenu link, hitting the `Down Arrow` will bring the focus back to the first submenu link.
 * On the mobile menu, hitting the `Down Arrow` will move focus to the next same-level link. If on the last link on a level, hitting the `Down Arrow` will bring the focus back to the first link on the same level.
 
 ### Right Arrow
 * On the desktop menu, while on a top level link, hitting the `Right Arrow` will move focus to the next top level link.
 * If on the last top level link, hitting the `Right Arrow` will move focus back to the first top level link.
-* While on a subnav link, hitting the `Right Arrow` will close the current subnav and move focus to the next top level link. If there is no next top level link (already the last top level link), it will move focus back to the first top level link in the menu.
+* While on a submenu link, hitting the `Right Arrow` will close the current submenu and move focus to the next top level link. If there is no next top level link (already the last top level link), it will move focus back to the first top level link in the menu.
 
 ### Left Arrow
 * On the desktop menu, while on a top level link, hitting the `Left Arrow` will move focus to the previous top level link.
 * If on the first top level link, hitting the `Left Arrow` will move focus to the last top level link.
-* While on a subnav link, hitting the `Left Arrow` will close the current subnav and move focus to the previous top level link. If there is no previous top level link (already the first top level link), it will move focus to the last top level link in the menu.
+* While on a submenu link, hitting the `Left Arrow` will close the current submenu and move focus to the previous top level link. If there is no previous top level link (already the first top level link), it will move focus to the last top level link in the menu.
 
 ### Home
 * While on a top level link, hitting the `Home` key will move focus to the first top level link.
-* While on a subnav link, hitting the `Home` key will move focus to the first same-level subnav link.
+* While on a submenu link, hitting the `Home` key will move focus to the first same-level submenu link.
 
 ### End
 * While on a top level link, hitting the `End` key will move focus to the last top level link.
-* While on a subnav link, hitting the `End` key will move focus to the last same-level subnav link.
+* While on a submenu link, hitting the `End` key will move focus to the last same-level submenu link.
