@@ -44,12 +44,12 @@ Due to the of the restrictive nature of ARIA menus, we choose to not go with tha
 * If on the last link in a second level submenu, hitting `Tab` will close the submenu and focus on the next top level link.
 
 ### Spacebar/Enter
-* Hitting `Spacebar/Enter` on the mobile menu button will show the menu (and site-search on a variant) and place focus on the first top level menu link.
+* Hitting `Spacebar/Enter` on the mobile menu button will show the menu (and site-search on a variant) and place focus on the first top level menu link. Also, the menu button text is changed from "Menu" to "Close"
 * Hitting `Spacebar/Enter` on a parent link (has submenu) will open the submenu and place focus on the first submenu link.
 
 ### Escape
 * If a submenu is open and the focus is on the main nav element (any links or the menu button), hitting `Escape` closes the submenu.
-* If on mobile and no submenus are open, if focus is on the main nav element, hitting `Escape` closes the mobile menu and return focus to the menu button.
+* If on mobile and no submenus are open, if focus is on the main nav element, hitting `Escape` closes the mobile menu and return focus to the menu button. Also, the menu button text is changed from "Close" back to "Menu".
 
 ### Up Arrow
 * On the desktop menu, while on a submenu link, hitting the `Up Arrow` will move focus to the previous submenu link. Allows wrapping from first to last submenu link.
