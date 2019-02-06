@@ -26,6 +26,7 @@ Due to the of the restrictive nature of ARIA menus, we choose to not go with tha
 * Use the semantic HTML5 `<nav>` element to define a navigation landmark. There is no need for an ARIA `role="navigation"` attribute since `<nav>` already communicates that this component has a role of navigation. It is preferable for developers to use semantic HTML element over using ARIA attributes whenever possible.
 * Since there might be more than one navigation landmarks on a site (e.g., footer nav or sidebar nav), we add a unique label using `aria-label="main"` inside the `<nav>` tag of the Main Navigation component.
 * Note: Do not use the landmark role as part of the aria-label. For example, a navigation landmark with a label "Main Navigation" will be announced by a screen reader as "Main Navigation Navigation".
+* When a parent menu item (has submenu) is expanded/closed, the attribute `aria-expanded` is toggled `"true"` or `"false"` in the triggering element `<a>`.
 
 ### Menu Button (XS, SM & MD breakpoints)
 * For browser width at max MD breakpoint or smaller, a menu button (HTML `<button>` element) is used to toggle the display of the main menu.
