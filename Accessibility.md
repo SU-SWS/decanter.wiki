@@ -38,7 +38,7 @@ During our search for a good example solution, we found that the majority of exi
 ### Menu Button (XS, SM & MD breakpoints)
 * For browser width at max MD breakpoint or smaller, a menu button (HTML `<button>` element) is used to toggle the display of the main menu.
 * We put the menu button inside the `<nav>` element since some AT allow users to skip to `<nav>` landmarks. We do not want the `<nav>` element to be completely empty when the menu is hidden.
-* We chose not to give the menu button an `aria-haspopup` attribute. When an `aria-haspopup` attribute is present, it is implied that the pop up item is an ARIA menu, which has very strict specifications and easily become unusable if it deviates from specifications even slightly. Since we have a search bar in one variants of our component, we choose to omit this attribute.
+* We chose not to give the menu button an `aria-haspopup` attribute. When an `aria-haspopup` attribute is present, many AT interpret that as a button for an ARIA menu, which has very strict specifications and easily become unusable if it deviates from specifications even slightly. Since we have a search bar in one variants of our component, we choose to omit this attribute. Also the `aria-expanded` attribute should already communicate that there is hidden content.
 * When the main menu is hidden, the menu button has `aria-expanded` set to `false` which communicates to the screen reader that there is hidden content. When the button is activated, `aria-expanded` is set to `true` to communicate the change of state.
 
 ## Keyboard Behaviors
