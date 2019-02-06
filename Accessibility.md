@@ -8,7 +8,7 @@ While many resources exist today on building an accessible website navigation me
 
 When designing and building the Main Navigation component in Decanter, we want it to be accessible - it should support users (vision impaired or motor impaired) who use screen readers and/or keyboards to navigate websites. It also needs to provide site builders the option of having second level drop down menus. Since there is no perfect "model" accessible site navigation out there, we had to come up with a logical solution that best meets our needs and our users' needs. We are documenting the research we did on this topic and the properties and behavior of this component below.
 
-## Research & Our Approach
+## Research
 There are mainly two ways of handling accessible website navigation with drop down menus out there currently:
 
 1. Involves the use of ARIA attributes that communicate to assistive technologies (AT) that the component is an application menu, eg, the ARIA roles `menu`, `menubar`, `menuitem` and the use of `aria-haspopup`. We will refer to this type of menus as "ARIA menus".
@@ -18,6 +18,9 @@ To create an actual usable ARIA menu (method #1), developers must follow very re
 
 During our search for a good example solution, we found that the majority of existing ARIA menus were incorrectly implemented, including the widely used Bootstrap 2 drop down menu which was then adopted, with or without modifications, by many developers.
 
+We also looked at the main menu on the [Stanford Identity Toolkit](https://identity.stanford.edu) website, since the menu has some similarities to the one that we are building. There are certain properties that we adopt from this menu - the click behaviors and some of the existing keyboard behaviors (`Escape`, `Enter`) and some that we would like to remove (the use of ARIA roles) or add to (e.g. more keyboard binds).
+
+## Our Approach
 Due to the of the restrictive nature of ARIA menus, we choose to not go with that approach and instead implement our component as simply links organized in a nested `<ul>` structure without ARIA roles inside the native `<nav>` element. However, we also include most, if not all, of the keyboard behaviors expected of ARIA menus so keyboard users can navigate the menu more conveniently, as well as some ARIA attributes that allow AT to communicate to the user if there are hidden content that needs to be expanded and any change of state of an element (e.g., when a menu item is expanded or closed).
 
 ## WAI-ARIA Landmark, Roles, States, and Properties
