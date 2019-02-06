@@ -28,7 +28,7 @@ To create an actual usable ARIA menu (method #1), developers must follow very re
 
 During our search for a good example solution, we found that the majority of existing ARIA menus were incorrectly implemented, including the widely used Bootstrap 2 drop down menu which was then adopted, with or without modifications, by many developers.
 
-Due to the of the restrictive nature of ARIA menus, we choose to implement our component as simply links organized in a nested `<ul>` structure without ARIA roles inside the native `<nav>` element. However, we also include most, if not all, of the keyboard behaviors expected of ARIA menus so keyboard users can navigate the menu more conveniently. We also added an aria-label to the component (needed when there are more than one `<nav>` element on the page) and the `aria-expanded` attribute on elements that act as toggles of hidden content.
+Due to the of the restrictive nature of ARIA menus, we choose to not go with that approach and instead implement our component as simply links organized in a nested `<ul>` structure without ARIA roles inside the native `<nav>` element. However, we also include most, if not all, of the keyboard behaviors expected of ARIA menus so keyboard users can navigate the menu more conveniently. We also added an aria-label to the component (needed when there are more than one `<nav>` element on the page) and the `aria-expanded` attribute on elements that act as toggles of hidden content.
 
 ## WAI-ARIA Landmark, Roles, States, and Properties
 
