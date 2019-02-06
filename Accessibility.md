@@ -52,3 +52,7 @@ Due to the of the restrictive nature of ARIA menus, we choose to implement our c
 ### Spacebar/Enter
 * Hitting `Spacebar/Enter` on the mobile menu button will show the menu (and site-search on a variant) and place focus on the first top level menu link.
 * Hitting `Spacebar/Enter` on a top level parent link (has subnav) will open the subnav and place focus on the first subnav link.
+
+### Escape
+* If a subnav is open and the focus is on the main nav element (any links or the menu button), hitting `Escape` closes the subnav.
+* If on mobile and no subnavs are open, if focus is on the main nav element, hitting `Escape` closes the mobile menu and return focus to the menu button.
