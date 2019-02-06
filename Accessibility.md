@@ -8,7 +8,7 @@ While many resources exist today on building an accessible website navigation me
 
 When designing and building the Main Navigation component in Decanter, we want it to be accessible - it should support users (vision impaired or motor impaired) who use screen readers and/or keyboards to navigate websites. It also needs to provide site builders the option of having second level drop down menus. Since there is no perfect "model" accessible site navigation out there, we had to come up with a logical solution that best meets our needs and our users' needs. We are documenting the research we did on this topic and the properties and behavior of this component below.
 
-## Research
+## Research & Our Approach
 There are mainly two ways of handling accessible website navigation with drop down menus out there currently:
 
 1. Involves the use of ARIA attributes that communicate to assistive technologies (AT) that the component is an application menu, eg, the ARIA roles `menu`, `menubar`, `menuitem` and the use of `aria-haspopup`. We will refer to this type of menus as "ARIA menus".
