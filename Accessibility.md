@@ -69,4 +69,17 @@ Due to the of the restrictive nature of ARIA menus, we choose to not go with tha
 ### Right Arrow
 * On the desktop menu, while on a top level link, hitting the `Right Arrow` will move focus to the next top level link.
 * If on the last top level link, hitting the `Right Arrow` will move focus back to the first top level link.
-* While on a subnav link, hitting the Right Arrow will close the current subnav and move focus to the next top level link. If there is no next top level link (already the last top level link), it will move focus back to the first top level link.
+* While on a subnav link, hitting the `Right Arrow` will close the current subnav and move focus to the next top level link. If there is no next top level link (already the last top level link), it will move focus back to the first top level link in the menu.
+
+### Left Arrow
+* On the desktop menu, while on a top level link, hitting the `Left Arrow` will move focus to the previous top level link.
+* If on the first top level link, hitting the `Left Arrow` will move focus to the last top level link.
+* While on a subnav link, hitting the `Left Arrow` will close the current subnav and move focus to the previous top level link. If there is no previous top level link (already the first top level link), it will move focus to the last top level link in the menu.
+
+### Home
+* While on a top level link, hitting the `Home` key will move focus to the first top level link.
+* While on a subnav link, hitting the `Home` key will move focus to the first same-level subnav link.
+
+### End
+* While on a top level link, hitting the `End` key will move focus to the last top level link.
+* While on a subnav link, hitting the `End` key will move focus to the last same-level subnav link.
