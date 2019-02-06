@@ -58,22 +58,20 @@ Due to the of the restrictive nature of ARIA menus, we choose to not go with tha
 * If on mobile and no submenus are open, if focus is on the main nav element, hitting `Escape` closes the mobile menu and return focus to the menu button.
 
 ### Up Arrow
-* On the desktop menu, while on a submenu link, hitting the `Up Arrow` will move focus to the previous submenu link. If on the first submenu link, hitting the `Up Arrow` will bring the focus back to the last submenu link.
-* On the mobile menu, hitting the `Up Arrow` will move focus to the next same-level link. If on the first link on a level, hitting the `Up Arrow` will bring the focus back to the last link on the same level.
+* On the desktop menu, while on a submenu link, hitting the `Up Arrow` will move focus to the previous submenu link. Allows wrapping from first to last submenu link.
+* On the mobile menu, hitting the `Up Arrow` will move focus to the next same-level link. Allows wrapping from first to last same-level link.
 
 ### Down Arrow
 * On the desktop menu, while on a top level parent link (has submenu), hitting the `Down Arrow` will open the submenu and place focus on the first submenu link.
-* On the desktop menu, while on a submenu link, hitting the `Down Arrow` will move focus to the next submenu link. If on the last submenu link, hitting the `Down Arrow` will bring the focus back to the first submenu link.
-* On the mobile menu, hitting the `Down Arrow` will move focus to the next same-level link. If on the last link on a level, hitting the `Down Arrow` will bring the focus back to the first link on the same level.
+* On the desktop menu, while on a submenu link, hitting the `Down Arrow` will move focus to the next submenu link. Allows wrapping from last to first submenu link.
+* On the mobile menu, hitting the `Down Arrow` will move focus to the next same-level link. Allows wrapping from last to first same-level link.
 
 ### Right Arrow
-* On the desktop menu, while on a top level link, hitting the `Right Arrow` will move focus to the next top level link.
-* If on the last top level link, hitting the `Right Arrow` will move focus back to the first top level link.
+* On the desktop menu, while on a top level link, hitting the `Right Arrow` will move focus to the next top level link. Allows wrapping from last to first top level link.
 * While on a submenu link, hitting the `Right Arrow` will close the current submenu and move focus to the next top level link. If there is no next top level link (already the last top level link), it will move focus back to the first top level link in the menu.
 
 ### Left Arrow
-* On the desktop menu, while on a top level link, hitting the `Left Arrow` will move focus to the previous top level link.
-* If on the first top level link, hitting the `Left Arrow` will move focus to the last top level link.
+* On the desktop menu, while on a top level link, hitting the `Left Arrow` will move focus to the previous top level link. Allows wrapping from first to last top level link.
 * While on a submenu link, hitting the `Left Arrow` will close the current submenu and move focus to the previous top level link. If there is no previous top level link (already the first top level link), it will move focus to the last top level link in the menu.
 
 ### Home
