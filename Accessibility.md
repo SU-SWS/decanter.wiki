@@ -45,7 +45,8 @@ Due to the of the restrictive nature of ARIA menus, we choose to implement our c
 
 ## Keyboard Behaviors
 ### TAB
-While on first level link, hitting TAB/Shift-TAB will focus on the next/previous first level link.
-While on second level ink, hitting TAB/Shift-TAB will focus on next/previous second level link. If on the last link in a second level subnav, hitting TAB will close the subnav and focus on the next first level link.
+* While on first level link, hitting TAB/Shift-TAB will focus on the next/previous first level link.
+* While on second level link in the subnav, hitting TAB/Shift-TAB will focus on next/previous second level link. 
+* If on the last link in a second level subnav, hitting TAB will close the subnav and focus on the next first level link.
 
 ###
