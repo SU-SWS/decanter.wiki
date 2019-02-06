@@ -59,4 +59,4 @@ Due to the of the restrictive nature of ARIA menus, we choose to implement our c
 
 ### Up Arrow
 * On the desktop menu, while on a subnav link, hitting the `Up Arrow` will move focus to the previous subnav link. If on the first subnav link, hitting the `Up Arrow` will bring the focus back to the last subnav link.
-* On the mobile menu, hitting the `Up Arrow` will move focus to the next same-level link. If on the first link on a level, hitting the `Up Arrow` will bring the focus back to the last same-level link.
+* On the mobile menu, hitting the `Up Arrow` will move focus to the next same-level link. If on the first link on a level, hitting the `Up Arrow` will bring the focus back to the last link on the same level.
