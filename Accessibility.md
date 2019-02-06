@@ -44,5 +44,8 @@ Due to the of the restrictive nature of ARIA menus, we choose to implement our c
 * When the main menu is hidden, the menu button has `aria-expanded` set to `false` which communicates to the screen reader that there is hidden content. When the button is activated, `aria-expanded` is set to `true` to communicate the change of state.
 
 ## Keyboard Behaviors
+###TAB
+While on first level link, hitting TAB/Shift-TAB will focus on the next/previous first level link.
+While on second level ink, hitting TAB/Shift-TAB will focus on next/previous second level link. If on the last link in a second level subnav, hitting TAB will close the subnav and focus on the next first level link.
 
-
+###
