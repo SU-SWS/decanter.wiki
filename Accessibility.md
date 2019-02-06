@@ -8,16 +8,6 @@ While many resources exist today on building an accessible website navigation me
 
 When designing and building the Main Navigation component in Decanter, we want it to be accessible - it should support users (vision impaired or motor impaired) who use screen readers and/or keyboards to navigate websites. It also needs to provide site builders the option of having second level drop down menus. Since there is no perfect "model" accessible site navigation out there, we had to come up with a logical solution that best meets our needs and our users' needs. We are documenting the research we did on this topic and the properties and behavior of this component below.
 
-## Resources
-* https://www.levelaccess.com/challenges-mega-menus-standard-menus-make-accessible/
-* https://www.w3.org/TR/wai-aria-practices/
-* https://a11y-style-guide.com/style-guide/section-navigation.html
-* http://adobe-accessibility.github.io/Accessible-Mega-Menu/
-* https://inclusive-components.design/menus-menu-buttons/
-* https://www.marcozehe.de/2018/09/22/wai-aria-menus-and-why-you-should-generally-avoid-using-them/
-* http://adrianroselli.com/2017/10/dont-use-aria-menu-roles-for-site-nav.html
-* https://identity.stanford.edu/
-
 ## Research
 There are mainly two ways of handling accessible website navigation with drop down menus out there currently:
 
@@ -81,3 +71,13 @@ Due to the of the restrictive nature of ARIA menus, we choose to not go with tha
 ### End
 * While on a top level link, hitting the `End` key will move focus to the last top level link.
 * While on a submenu link, hitting the `End` key will move focus to the last same-level submenu link.
+
+## Resources
+* https://www.levelaccess.com/challenges-mega-menus-standard-menus-make-accessible/
+* https://www.w3.org/TR/wai-aria-practices/
+* https://a11y-style-guide.com/style-guide/section-navigation.html
+* http://adobe-accessibility.github.io/Accessible-Mega-Menu/
+* https://inclusive-components.design/menus-menu-buttons/
+* https://www.marcozehe.de/2018/09/22/wai-aria-menus-and-why-you-should-generally-avoid-using-them/
+* http://adrianroselli.com/2017/10/dont-use-aria-menu-roles-for-site-nav.html
+* https://identity.stanford.edu/
