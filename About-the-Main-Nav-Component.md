@@ -74,7 +74,7 @@ Due to the restrictive nature of ARIA menus, we choose to not go with that appro
 
 ## Click Behaviors
 * Clicking the mobile menu button will toggle the display of the menu (and site-search on a variant) and place focus on the first top level menu link after the menu is expanded. Also, the menu button text is changed between "Menu" and "Close".
-* Clicking on a parent link (has submenu) will first close any other open submenu, and toggle the display of its own submenu and place focus on the first submenu link.
+* If a submenu is closed, clicking on its parent link will expanded the submenu and close any other open submenus. If a submenu is expanded, clicking on its parent link will close the submenu.
 * On desktop, when a submenu is open, clicking anywhere on the page will close the submenu.
 
 ## Resources
