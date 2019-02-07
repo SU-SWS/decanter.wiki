@@ -3,4 +3,4 @@ This project conforms to level AA WCAG 2.0 standards as required by the universi
 If you have found an accessibility error or have a suggestion please create a ticket. 
 
 ## Accessible Site Navigation
-Visit "[About the Main Nav Component](https://github.com/SU-SWS/decanter/wiki/About-the-Main-Nav-Component)" for information on how we build our accessible site navigation component.
+* See "[About the Main Nav Component](https://github.com/SU-SWS/decanter/wiki/About-the-Main-Nav-Component)" for information on how we build our accessible site navigation component.
