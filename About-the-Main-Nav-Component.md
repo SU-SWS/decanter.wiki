@@ -72,6 +72,11 @@ Due to the restrictive nature of ARIA menus, we choose to not go with that appro
 * While on a top level link, hitting the `End` key will move focus to the last top level link.
 * While on a submenu link, hitting the `End` key will move focus to the last same-level submenu link.
 
+## Click Behaviors
+* Clicking the mobile menu button will toggle the display of the menu (and site-search on a variant) and place focus on the first top level menu link after the menu is expanded. Also, the menu button text is changed between "Menu" and "Close".
+* Clicking on a parent link (has submenu) will first close any other open submenu, and toggle the display of its own submenu and place focus on the first submenu link.
+* On desktop, when a submenu is open, clicking anywhere on the page will close the submenu.
+
 ## Resources
 * https://www.levelaccess.com/challenges-mega-menus-standard-menus-make-accessible/
 * https://www.w3.org/TR/wai-aria-practices/
