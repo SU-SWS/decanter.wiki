@@ -77,6 +77,11 @@ Since Decanter components are adopted by developers who would likely tweak them 
 * If a submenu is closed, clicking on its parent link will expand the submenu and close any other open submenus. If a submenu is expanded, clicking on its parent link will close the submenu.
 * On desktop, when a submenu is open, clicking anywhere on the page will close the submenu.
 
+## Variant With Site Search
+* There is a variant of the main nav component that includes the site search in XS, SM and MD breakpoint ranges.
+* Since the main role of this component is to provide a list of links for users to navigate around the site, even though visually the site search is above the links when the mobile menu is expanded, when a user opens the submenu, focus is placed on the first link item instead of on the site search. 
+* When a user is on the last top level menu link, hitting `Tab` will move focus to the site search.
+
 ## Resources
 * https://www.levelaccess.com/challenges-mega-menus-standard-menus-make-accessible/
 * https://www.w3.org/TR/wai-aria-practices/
