@@ -44,7 +44,7 @@ Since Decanter components are adopted by developers who would likely tweak them 
 * Hitting `Spacebar/Enter` on a parent link (has submenu) will open the submenu and place focus on the first submenu link.
 
 ### Escape
-* If a submenu is open and the focus is within the main nav component (any links, menu button), hitting `Escape` closes the submenu. if the focus is on a submenu link, hitting `Escape` closes the submenu and return focus to its parent link.
+* If a submenu is open and the focus is within the main nav component (any links, menu button), hitting `Escape` closes the submenu. If the focus is on a submenu link, hitting `Escape` closes the submenu and return focus to its parent link.
 * If on mobile and no submenus are open, if focus is within the main nav component, hitting `Escape` closes the mobile menu and return focus to the menu button. Also, the menu button text is changed from "Close" back to "Menu".
 
 ### Up Arrow
