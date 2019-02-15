@@ -4,9 +4,9 @@ While many resources exist today on building an accessible website navigation me
 
 When designing and building the Main Navigation component in Decanter, we want it to be accessible - it should support users (vision impaired or motor impaired) who use screen readers and/or keyboards to navigate websites. It also needs to provide site builders the option of having second level drop down menus. Since there is no perfect "model" accessible site navigation out there, we had to come up with a logical solution that best meets our needs and our users' needs. We are documenting the research we did on this topic and the properties and behavior of this component below.
 
-_Note: _
-_* In the text that follows, **AT** stands for Assistive Technology (or Assistive Technologies)._
-_* The current scope of the Main Nav component includes only 2 levels of menu links (top level and submenus)._
+_Note:_
+_ * In the text that follows, **AT** stands for Assistive Technology (or Assistive Technologies)._
+_ * The current scope of the Main Nav component includes only 2 levels of menu links (top level and submenus)._
 
 
 ## Research
