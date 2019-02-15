@@ -22,7 +22,7 @@ During our search for a good example solution, we found that the majority of exi
 We also looked at the main menu on the [Stanford Identity Toolkit](https://identity.stanford.edu) website, since the menu has some similarities to the one that we are building. There are certain properties that we adopt from this menu - the click behaviors and some of the existing keyboard behaviors (`Escape`, `Enter`). However, there are also practices that we would like to move away from (the use of ARIA roles) and features that we want to add (e.g. more keyboard bindings).
 
 ## Our Approach
-Since Decanter components are adopted by developers who would likely tweak them to fit specific projects' needs, due to the unforgiving nature of ARIA menus, we choose not to go with that approach. Instead, we implement our component as simply links organized in a nested `<ul>` structure inside the native `<nav>` element, and without the use of ARIA roles. However, we do include most, if not all, of the keyboard behaviors expected of ARIA menus so keyboard users can navigate the menu more conveniently. We also include some ARIA attributes that allow AT to communicate to the user if there are hidden content that needs to be expanded and any change of state of the elements (e.g., when a menu item is expanded or closed) within the component.
+Since Decanter components are adopted by developers who would likely tweak them to fit specific projects' needs, due to the unforgiving nature of ARIA menus, we choose not to go with that approach. Instead, we implement our component as simply links organized in a nested `<ul>` structure inside the native `<nav>` element, and without the use of ARIA roles. However, we do include most, if not all, of the keyboard behaviors expected of ARIA menus so keyboard users can navigate the menu more conveniently. We also include some ARIA attributes that allow AT to communicate to the user if there is hidden content that needs to be expanded and any change of state of the elements (e.g., when a menu item is expanded or closed) within the component.
 
 ## WAI-ARIA Landmark, Roles, States, and Properties
 
@@ -46,11 +46,11 @@ Since Decanter components are adopted by developers who would likely tweak them 
 
 ### Spacebar/Enter
 * Hitting `Spacebar/Enter` on the mobile menu button will expand the menu (and site-search on a variant) and place focus on the first top level menu link. Also, the menu button text is changed from "Menu" (or other custom button label text) to "Close".
-* Hitting `Spacebar/Enter` on link that has submenu will open the submenu and place focus on the first submenu link.
+* Hitting `Spacebar/Enter` on a link that has submenu will open the submenu and place focus on the first submenu link.
 
 ### Escape
-* If a submenu is open and the focus is within the main nav component (any links, menu button), hitting `Escape` closes the submenu. If the focus is on a submenu link, hitting `Escape` closes the submenu and return focus to its parent link.
-* If on mobile and no submenus are open, if focus is within the main nav component, hitting `Escape` closes the mobile menu and return focus to the menu button. Also, the menu button text is changed from "Close" back to "Menu".
+* If a submenu is open and the focus is within the Main Nav component (any links, menu button, search form), hitting `Escape` closes the submenu. If the focus is on a submenu link, hitting `Escape` closes the submenu and return focus to its parent link.
+* If on mobile and no submenus are open, if focus is within the Main Nav component, hitting `Escape` closes the mobile menu and return focus to the menu button. Also, the menu button text is changed from "Close" back to "Menu".
 
 ### Up Arrow
 * On the desktop menu, while on a submenu link, hitting the `Up Arrow` will move focus to the previous submenu link. Allows wrapping from first to last submenu link.
