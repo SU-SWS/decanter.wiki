@@ -41,8 +41,8 @@ Since Decanter components are adopted by developers who would likely tweak them 
 ## Keyboard Behaviors
 ### Tab
 * While on top level link, hitting `Tab/Shift-Tab` will focus on the next/previous top level link.
-* While on second level link in the submenu, hitting `Tab/Shift-Tab` will focus on next/previous second level link. 
-* If on the last link in a second level submenu, hitting `Tab` will close the submenu and focus on the next top level link.
+* While on a submenu link, hitting `Tab/Shift-Tab` will focus on next/previous same-level link. 
+* If on the last link in a submenu, hitting `Tab` will close the submenu and place focus on the next top level link.
 
 ### Spacebar/Enter
 * Hitting `Spacebar/Enter` on the mobile menu button will expand the menu (and site-search on a variant) and place focus on the first top level menu link. Also, the menu button text is changed from "Menu" (or other custom button label text) to "Close".
