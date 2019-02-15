@@ -35,7 +35,7 @@ Since Decanter components are adopted by developers who would likely tweak them 
 ### Menu Button (XS, SM & MD breakpoints)
 * For browser width at max MD breakpoint or smaller, a "hamburger" menu button (HTML `<button>` element) is used to toggle the display of the main menu.
 * We put the menu button inside the `<nav>` element since some AT allow users to skip directly to `<nav>` landmarks. For that reason, we do not want the `<nav>` element to be completely empty when the menu is hidden.
-* We chose not to give the menu button an `aria-haspopup` attribute. When an `aria-haspopup` attribute is present, many AT interpret that as a button for an ARIA menu, which has very strict specifications and easily become unusable if it deviates from specifications even slightly. Since we have a search form in one variants of our component and ARIA menus do not allow search forms, we choose to omit the `aria-haspopup` attribute. Also, the `aria-expanded` attribute should already communicate to AT that there is hidden content.
+* We chose not to give the menu button an `aria-haspopup` attribute. When an `aria-haspopup` attribute is present, many AT interpret that as a button for an ARIA menu which has very restrictive specifications. Since we have a search form in one variants of our component and ARIA menus do not allow search forms, we choose to omit the `aria-haspopup` attribute. Also, the `aria-expanded` attribute should already communicate to AT that there is hidden content.
 * When the main menu is hidden, the menu button has `aria-expanded` set to `false` which communicates to the screen reader that there is hidden content. When the button is activated, `aria-expanded` is set to `true` to communicate the change of state.
 
 ## Keyboard Behaviors
