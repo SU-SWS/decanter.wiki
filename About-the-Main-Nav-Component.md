@@ -6,7 +6,7 @@ When designing and building the Main Navigation component in Decanter, we want i
 
 _Note:_
 * _In the text that follows, **AT** stands for Assistive Technology (or Assistive Technologies)._
-* _The current scope of the Main Nav component includes only 2 levels of menu links (top level and submenus)._
+* _The current scope of the Main Nav component includes only 2 levels of menu links (top level and submenu)._
 
 
 ## Research
