@@ -6,8 +6,11 @@ When designing and building the Main Navigation component in Decanter, we want i
 
 _Note:_
 * _In the text that follows, **AT** stands for Assistive Technology (or Assistive Technologies)._
-* _The current scope of the Main Nav component includes only 2 levels of menu links (top level and submenu)._
 
+## Scope
+The current scope of the Main Nav component as described on this page includes maximum 2 levels of menu links. One of the variants include a site search form for the mobile version when the Main Nav is expanded.
+
+In the future, it is possible that we would include support for more than 2 levels of menu links or even a mega menu component.
 
 ## Research
 There are mainly two ways of handling accessible website navigation with drop down menus out there currently:
