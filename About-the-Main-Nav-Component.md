@@ -10,7 +10,7 @@ _Note:_
 ## Scope
 The current scope of the Main Nav component as described on this page includes maximum 2 levels of menu links. One of the variants include a site search form for the mobile version when the Main Nav is expanded.
 
-In the future, it is possible that we would include support for more than 2 levels of menu links or even a mega menu component.
+In the future, it is possible that we would include support for more than 2 levels of menu links and perhaps a mega menu component.
 
 ## Research
 There are mainly two ways of handling accessible website navigation with drop down menus out there currently:
