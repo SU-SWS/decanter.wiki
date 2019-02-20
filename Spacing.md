@@ -1,1 +1,45 @@
-Placeholder
+Decanter includes a range of spacing types that impact a page's or an element’s appearance. These spacing types are: gutters, screen edge, element spacing, vertical rhythm, and typography scale.
+
+##Gutters
+
+* Gaps between cells in a grid layout not including the outside edge.
+* Gutters are set at each breakpoint
+* Values are curated and do not mathematically scale.
+* config is stored in a sass map.
+* namespace: flex_, grid_, or gutter_
+
+##Screen Edge
+
+* The minimal amount of space between the outside edge of a layout and the window frame.
+* Screen edge margins are set at each breakpoint up to and not including the biggest breakpoint
+* Values are curated and do not mathematically scale.
+* config is stored in a sass map.
+* namespace: screen_
+
+## Element Spacing
+
+* The space between elements within a component. This could be between several elements or between an element and the edge of the component's container.
+* Gap values are set at each breakpoint and scale value off of a base value
+* Values are curated and do not mathematically scale.
+* Base values are set on each breakpoint size
+* There are 10 scale ratios: 0.1666666, 0.3333, 0.5, 0.6666, 1, 1.4444, 2, 2.5, 4, 6
+* Config is stored in three sass maps
+* namespace: modular_, space_
+
+## Vertical Rhythm
+
+* The amount of space between the baseline of a text element and the next element.
+* The space value is set at each breakpoint for each heading level
+* The value is a calculation of the relative font size for the text element multiplied by the corresponding breakpoint scale value.
+* The scale value is set in a sass map
+* namespace: typography_
+
+## Typography Scale
+
+* Not directly related to whitespace but a sizing system related to vertical rhythm
+* The amount to scale the font size of the text element at a fixed ratio
+* Typography scale follows the Bourbon modular-scale mixin formula with a 1.25 scale ratio between each step
+* Bi-directional as font sizes can scale up or down
+* Not dependant on breakpoint
+* The scale ratio is set in a single sass variable
+* namespace: modular_typography_
