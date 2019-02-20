@@ -1,6 +1,5 @@
 # Development Standards
 
-
 ## Variable Names
 - No global prefix
 
