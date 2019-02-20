@@ -36,7 +36,7 @@ Include details on each available parameter
 #}
 ```
 
-## Spacing rule
+## Spacing rules
 Decanter includes a range of spacing types that impact a page's or an element’s appearance. Learn more about the rules, standards, and conventions related to spacing in Decanter on the [Spacing page](https://github.com/SU-SWS/decanter/wiki/Spacing).
 
 ### TODO
