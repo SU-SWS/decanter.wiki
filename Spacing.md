@@ -6,7 +6,7 @@ Decanter includes a range of spacing types that impact a page's or an element’
 * Gutters are set at each breakpoint
 * Values are curated and do not mathematically scale.
 * config is stored in a sass map.
-* namespace: flex_, grid_, or gutter_
+* namespace: `flex_`, `grid_`, or `gutter_`
 
 ## Screen Edge
 
@@ -15,7 +15,7 @@ Decanter includes a range of spacing types that impact a page's or an element’
 * Total width of the 12 columns is not fixed at each breakpoint, but rather expands as the viewport expands (with the exception of the `XXL` breakpoint, which is a centered beginning at 1500px);
 * Values are curated and do not mathematically scale.
 * config is stored in a sass map.
-* namespace: screen_
+* namespace: `screen_`
 
 ## Element Spacing
 
@@ -25,7 +25,7 @@ Decanter includes a range of spacing types that impact a page's or an element’
 * Base values are set on each breakpoint size
 * There are 10 scale ratios: 0.1666666, 0.3333, 0.5, 0.6666, 1, 1.4444, 2, 2.5, 4, 6
 * Config is stored in three sass maps
-* namespace: modular_, space_
+* namespace: `modular_`, `space_`
 
 ## Vertical Rhythm
 
@@ -33,7 +33,7 @@ Decanter includes a range of spacing types that impact a page's or an element’
 * The space value is set at each breakpoint for each heading level
 * The value is a calculation of the relative font size for the text element multiplied by the corresponding breakpoint scale value.
 * The scale value is set in a sass map
-* namespace: typography_
+* namespace: `typography_`
 
 ## Typography Scale
 
@@ -43,4 +43,4 @@ Decanter includes a range of spacing types that impact a page's or an element’
 * Bi-directional as font sizes can scale up or down
 * Not dependant on breakpoint
 * The scale ratio is set in a single sass variable
-* namespace: modular_typography_
+* namespace: `modular_typography_`
