@@ -36,16 +36,10 @@ Include details on each available parameter
 #}
 ```
 
-
-
-
-
+## Spacing rule
+Decanter includes a range of spacing types that impact a page's or an element’s appearance. Learn more about the rules, standards, and conventions related to spacing in Decanter on the [Spacing page](https://github.com/SU-SWS/decanter/wiki/Spacing).
 
 ### TODO
-
-
-
-
 
 Developer Conventions
 
@@ -65,4 +59,3 @@ Developer Conventions
   - Master should always be stable
   - Github issue queue to track issues and work
 - .scss files not .sass
-
