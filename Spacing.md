@@ -52,6 +52,8 @@ While not directly related to whitespace, Typography scale is a sizing system th
 
 The amount a text element's font size scales is a fixed ratio. Typography scale follows the [Bourbon `modular-scale` mixin](https://www.bourbon.io/docs/5.1.0/#modular-scale) formula with a 1.25 scale ratio between each step. Typography scale is bi-directional, as font sizes can scale up or down, and is not dependent on breakpoints.
 
+![Typography Scale](https://user-images.githubusercontent.com/8933670/53123612-51d15b80-350e-11e9-92ef-adbe4757c287.png)
+
 ### Developer notes
 
 The scale ratio is set in a single SASS variable.
