@@ -34,17 +34,17 @@ Config is stored in three sass maps.
 
 ## Vertical Rhythm
 
-* The amount of space between the baseline of a text element and the next element.
-* The space value is set at each breakpoint for each heading level
-* The value is a calculation of the relative font size for the text element multiplied by the corresponding breakpoint scale value.
-* The scale value is set in a sass map
-* namespace: `typography_`
+Vertical rhythm is the amount of space between the baseline of a text element and the next element. The values are set for each heading level at each breakpoint. The values are determined by a calculation of the relative font size for the text element multiplied by the corresponding breakpoint scale value.
+
+### Developer notes
+
+The scale value is set in a sass map.
+
+**Namespace:** `typography_`
 
 ## Typography Scale
 
-* Not directly related to whitespace but a sizing system related to vertical rhythm
-* The amount to scale the font size of the text element at a fixed ratio
-* Typography scale follows the Bourbon modular-scale mixin formula with a 1.25 scale ratio between each step
+While not directly related to whitespace, Typography scale is a sizing system that is related to vertical rhythm. The amount a text element's font size scales is a fixed ratio. Typography scale follows the [Bourbon `modular-scale` mixin](https://www.bourbon.io/docs/5.1.0/#modular-scale) formula with a 1.25 scale ratio between each step.
 * Bi-directional as font sizes can scale up or down
 * Not dependant on breakpoint
 * The scale ratio is set in a single sass variable
