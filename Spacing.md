@@ -22,13 +22,15 @@ Config is stored in a sass map.
 
 ## Element Spacing
 
-* The space between elements within a component. This could be between several elements or between an element and the edge of the component's container.
-* Gap values are set at each breakpoint and scale value off of a base value
-* Values are curated and do not mathematically scale.
-* Base values are set on each breakpoint size
-* There are 10 scale ratios: 0.1666666, 0.3333, 0.5, 0.6666, 1, 1.4444, 2, 2.5, 4, 6
-* Config is stored in three sass maps
-* namespace: `modular_`, `space_`
+Element spacing is the space between elements within a component. This spacing can be between several elements, or between an element and the edge of the component's container. The values are set at each breakpoint and scale off of a set base value, which are set at each breakpoint. Element spacing values are curated and do not mathematically scale.
+
+### Developer notes
+
+There are 10 scale ratios: 0.1666666, 0.3333, 0.5, 0.6666, 1, 1.4444, 2, 2.5, 4, 6
+
+Config is stored in three sass maps.
+
+**Namespace:** `modular_`, `space_`
 
 ## Vertical Rhythm
 
