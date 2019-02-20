@@ -16,7 +16,7 @@ Config is stored in a SASS map.
 
 ## Screen Edge
 
-Screen edge is the minimal amount of space between the outside edge of a layout and the window frame. Its margins are set at each breakpoint, up to and not including the biggest breakpoint (`2XL`). The total width of the 12 column grid is not fixed at each breakpoint, but rather expands as the viewport expands (with the exception of the `2XL` breakpoint, which is a centered beginning at `1500px`). Screen edge values are curated and do not mathematically scale.
+Screen edge is the minimal amount of space between the outside edge of a layout and the window frame. Its margins are set at each breakpoint, up to and not including the biggest breakpoint (`2XL`). The total width of the 12 column grid is not fixed at each breakpoint, but rather expands as the viewport expands, with the exception of the `2XL` breakpoint, which is a centered beginning at `1700px` (`1500px` breakpoint plus `100px` margin on each side). Screen edge values are curated and do not mathematically scale.
 
 ### Developer notes
 
@@ -36,7 +36,7 @@ There are 10 scale ratios: 0.1666666, 0.3333, 0.5, 0.6666, 1, 1.4444, 2, 2.5, 4,
 
 Config is stored in three SASS maps.
 
-**Namespace:** `modular_`, `space_`
+**Namespace:** `modular_spacing`
 
 ## Vertical Rhythm
 
