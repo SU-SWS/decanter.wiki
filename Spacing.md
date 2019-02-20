@@ -6,7 +6,7 @@ Gutters are the gaps between cells in a grid layout – not including the outsid
 
 ### Developer notes
 
-Config is stored in a sass map.
+Config is stored in a SASS map.
 
 **Namespace:** `flex_`, `grid_`, or `gutter_`
 
@@ -16,7 +16,7 @@ Screen edge is the minimal amount of space between the outside edge of a layout 
 
 ### Developer notes
 
-Config is stored in a sass map.
+Config is stored in a SASS map.
 
 **Namespace:** `screen_`
 
@@ -28,7 +28,7 @@ Element spacing is the space between elements within a component. This spacing c
 
 There are 10 scale ratios: 0.1666666, 0.3333, 0.5, 0.6666, 1, 1.4444, 2, 2.5, 4, 6
 
-Config is stored in three sass maps.
+Config is stored in three SASS maps.
 
 **Namespace:** `modular_`, `space_`
 
@@ -38,14 +38,18 @@ Vertical rhythm is the amount of space between the baseline of a text element an
 
 ### Developer notes
 
-The scale value is set in a sass map.
+The scale value is set in a SASS map.
 
 **Namespace:** `typography_`
 
 ## Typography Scale
 
-While not directly related to whitespace, Typography scale is a sizing system that is related to vertical rhythm. The amount a text element's font size scales is a fixed ratio. Typography scale follows the [Bourbon `modular-scale` mixin](https://www.bourbon.io/docs/5.1.0/#modular-scale) formula with a 1.25 scale ratio between each step.
-* Bi-directional as font sizes can scale up or down
-* Not dependant on breakpoint
-* The scale ratio is set in a single sass variable
-* namespace: `modular_typography_`
+While not directly related to whitespace, Typography scale is a sizing system that is related to vertical rhythm. 
+
+The amount a text element's font size scales is a fixed ratio. Typography scale follows the [Bourbon `modular-scale` mixin](https://www.bourbon.io/docs/5.1.0/#modular-scale) formula with a 1.25 scale ratio between each step. Typography scale is bi-directional, as font sizes can scale up or down, and is not dependent on breakpoints.
+
+### Developer notes
+
+The scale ratio is set in a single SASS variable.
+
+**Namespace:** `modular_typography_`
