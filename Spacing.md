@@ -1,6 +1,6 @@
 Decanter includes a range of spacing types that impact a page's or an element’s appearance. These spacing types are: gutters, screen edge, element spacing, vertical rhythm, and typography scale.
 
-##Gutters
+## Gutters
 
 * Gaps between cells in a grid layout not including the outside edge.
 * Gutters are set at each breakpoint
@@ -8,7 +8,7 @@ Decanter includes a range of spacing types that impact a page's or an element’
 * config is stored in a sass map.
 * namespace: flex_, grid_, or gutter_
 
-##Screen Edge
+## Screen Edge
 
 * The minimal amount of space between the outside edge of a layout and the window frame.
 * Screen edge margins are set at each breakpoint up to and not including the biggest breakpoint
