@@ -28,6 +28,8 @@ Config is stored in a SASS map.
 
 Element spacing is the space between elements within a component. This spacing can be between several elements, or between an element and the edge of the component's container. The values are set at each breakpoint and scale off of a set base value, which are set at each breakpoint. Element spacing values are curated and do not mathematically scale.
 
+![Element Spacing](https://user-images.githubusercontent.com/8933670/53123740-9d840500-350e-11e9-9507-23a4f2bb54f0.png)
+
 ### Developer notes
 
 There are 10 scale ratios: 0.1666666, 0.3333, 0.5, 0.6666, 1, 1.4444, 2, 2.5, 4, 6
