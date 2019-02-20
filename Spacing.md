@@ -12,6 +12,7 @@ Decanter includes a range of spacing types that impact a page's or an element’
 
 * The minimal amount of space between the outside edge of a layout and the window frame.
 * Screen edge margins are set at each breakpoint up to and not including the biggest breakpoint
+* Total width of the 12 columns is not fixed at each breakpoint, but rather expands as the viewport expands (with the exception of the `XXL` breakpoint, which is a centered beginning at 1500px);
 * Values are curated and do not mathematically scale.
 * config is stored in a sass map.
 * namespace: screen_
