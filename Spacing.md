@@ -4,9 +4,9 @@ Decanter includes a range of spacing types that impact a page's or an element’
 
 Gutters are the gaps between cells in a grid layout – not including the outside edge – and are set at each breakpoint. Gutter values are curated and do not mathematically scale.
 
-![screen shot 2019-02-20 at 12 41 33 pm](https://user-images.githubusercontent.com/8933670/53123308-9b6d7680-350d-11e9-8f3f-efc58e2b2f8b.png)
-![screen shot 2019-02-20 at 12 42 08 pm](https://user-images.githubusercontent.com/8933670/53123313-9dcfd080-350d-11e9-8bfd-bd21c89d86b9.png)
-![screen shot 2019-02-20 at 12 42 25 pm](https://user-images.githubusercontent.com/8933670/53123314-9f00fd80-350d-11e9-9b49-800d9296a858.png)
+![XS, SM, MD](https://user-images.githubusercontent.com/8933670/53123308-9b6d7680-350d-11e9-8f3f-efc58e2b2f8b.png)
+![LG, XL](https://user-images.githubusercontent.com/8933670/53123313-9dcfd080-350d-11e9-8bfd-bd21c89d86b9.png)
+![2XL](https://user-images.githubusercontent.com/8933670/53123314-9f00fd80-350d-11e9-9b49-800d9296a858.png)
 
 ### Developer notes
 
