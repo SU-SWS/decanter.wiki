@@ -4,9 +4,9 @@ Decanter includes a range of spacing types that impact a page's or an element’
 
 Gutters are the gaps between cells in a grid layout – not including the outside edge – and are set at each breakpoint. Gutter values are curated and do not mathematically scale.
 
-![XS, SM, MD](https://user-images.githubusercontent.com/8933670/53123308-9b6d7680-350d-11e9-8f3f-efc58e2b2f8b.png)
-![LG, XL](https://user-images.githubusercontent.com/8933670/53123313-9dcfd080-350d-11e9-8bfd-bd21c89d86b9.png)
-![2XL](https://user-images.githubusercontent.com/8933670/53123314-9f00fd80-350d-11e9-9b49-800d9296a858.png)
+![Gutters XS, SM, MD](https://user-images.githubusercontent.com/8933670/53123308-9b6d7680-350d-11e9-8f3f-efc58e2b2f8b.png)
+![Gutters LG, XL](https://user-images.githubusercontent.com/8933670/53123313-9dcfd080-350d-11e9-8bfd-bd21c89d86b9.png)
+![Gutters 2XL](https://user-images.githubusercontent.com/8933670/53123314-9f00fd80-350d-11e9-9b49-800d9296a858.png)
 
 ### Developer notes
 
@@ -17,6 +17,8 @@ Config is stored in a SASS map.
 ## Screen Edge
 
 Screen edge is the minimal amount of space between the outside edge of a layout and the window frame. Its margins are set at each breakpoint, up to and not including the biggest breakpoint (`2XL`). The total width of the 12 column grid is not fixed at each breakpoint, but rather expands as the viewport expands, with the exception of the `2XL` breakpoint, which is a centered beginning at `1700px` (`1500px` breakpoint plus `100px` margin on each side). Screen edge values are curated and do not mathematically scale.
+
+![Screen Edge](https://user-images.githubusercontent.com/8933670/53132051-53594e80-3523-11e9-84c5-8d7290e36089.png)
 
 ### Developer notes
 
