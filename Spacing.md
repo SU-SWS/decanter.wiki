@@ -2,11 +2,13 @@ Decanter includes a range of spacing types that impact a page's or an element’
 
 ## Gutters
 
-* Gaps between cells in a grid layout not including the outside edge.
-* Gutters are set at each breakpoint
-* Values are curated and do not mathematically scale.
-* config is stored in a sass map.
-* namespace: `flex_`, `grid_`, or `gutter_`
+Gutters are the gaps between cells in a grid layout – not including the outside edge – and are set at each breakpoint. Gutter values are curated and do not mathematically scale.
+
+### Developer notes
+
+Config is stored in a sass map.
+
+**Namespace:** `flex_`, `grid_`, or `gutter_`
 
 ## Screen Edge
 
