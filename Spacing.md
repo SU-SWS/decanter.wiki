@@ -14,8 +14,11 @@ Config is stored in a sass map.
 
 Screen edge is the minimal amount of space between the outside edge of a layout and the window frame. Its margins are set at each breakpoint, up to and not including the biggest breakpoint (`2XL`). The total width of the 12 column grid is not fixed at each breakpoint, but rather expands as the viewport expands (with the exception of the `2XL` breakpoint, which is a centered beginning at `1500px`). Screen edge values are curated and do not mathematically scale.
 
-* config is stored in a sass map.
-* namespace: `screen_`
+### Developer notes
+
+Config is stored in a sass map.
+
+**Namespace:** `screen_`
 
 ## Element Spacing
 
