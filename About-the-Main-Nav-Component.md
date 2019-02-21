@@ -31,7 +31,7 @@ Since Decanter components are adopted by developers who would likely tweak them 
 
 ### Main Menu
 * The [first rule of ARIA use](https://www.w3.org/TR/using-aria/#rule1) states that developers should use native semantic HTML element over using ARIA attributes (e.g., role) whenever possible. Following this rule, we define our navigation landmark using the semantic HTML5 `<nav>` element. There is no need for an ARIA `role="navigation"` attribute since `<nav>` already communicates that this component has a role of navigation.
-* Since there might be more than one navigation landmarks on a site (e.g., footer nav or sidebar nav), we add a unique label using `aria-label="main menu"` inside the `<nav>` tag of the Main Navigation component.
+* Since there might be more than one navigation landmarks on a site (e.g., footer nav or sidebar nav), we add a unique label using `aria-label="main menu"` inside the `<nav>` tag of the Main Navigation component. If there are multiple Main Nav components on a page with different content, each should have a unique aria label.
 * Note: Do not use the landmark role as part of the aria-label. For example, a `<nav>` landmark with a label "Main Navigation" will be announced by a screen reader as "Main Navigation Navigation".
 * When a parent menu item (has submenu) is expanded/collapsed, the attribute `aria-expanded` is toggled `"true"` or `"false"` in the triggering element `<a>`.
 
