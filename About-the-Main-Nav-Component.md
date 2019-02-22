@@ -81,7 +81,7 @@ Since Decanter components are adopted by developers who would likely tweak them 
 * While on a submenu link, hitting the `End` key will move focus to the last same-level submenu link.
 
 ## Click Behaviors
-* Clicking the mobile menu button will toggle the expand/collapse state of the menu (and site-search on a variant) and place focus on the first top level menu link after the menu is expanded. Also, the menu button text is changed between "Menu" (or custom button label text) and "Close".
+* Clicking the mobile menu button will toggle the expand/collapse state of the menu (and site-search on a variant) [and place focus on the first top level menu link after the menu is expanded] (changing this part right now to get rid of this behavior for mouse users). Also, the menu button text is changed between "Menu" (or custom button label text) and "Close".
 * If a submenu is closed, clicking on its parent link will expand the submenu and close any other open submenus. If a submenu is expanded, clicking on its parent link will close the submenu.
 * On desktop, when a submenu is open, clicking anywhere on the page will close the submenu.
 
