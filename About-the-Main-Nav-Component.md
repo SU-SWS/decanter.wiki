@@ -50,6 +50,7 @@ Since Decanter components are adopted by developers who would likely tweak them 
 ### Spacebar/Enter
 * Hitting `Spacebar/Enter` on the mobile menu button will expand the menu (and site-search on a variant) and place focus on the first top level menu link. Also, the menu button text is changed from "Menu" (or other custom button label text) to "Close".
 * Hitting `Spacebar/Enter` on a link that has submenu will open the submenu and place focus on the first submenu link.
+* Hitting `Spacebar/Enter` on a regular link (not a submenu trigger) will take the user to the target link.
 
 ### Escape
 * If a submenu is open and the focus is within the Main Nav component (any links, menu button, search form), hitting `Escape` closes the submenu. If the focus is on a submenu link, hitting `Escape` closes the submenu and return focus to its parent link.
