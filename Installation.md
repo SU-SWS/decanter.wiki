@@ -4,6 +4,7 @@ System Requirements
 To build and deploy code, you must have the following installed on your system:
 
 * NodeJS
+* Webpack
 * Grunt
 * KSS
 * GIT
@@ -17,6 +18,11 @@ You may refer to the respective links above for installation instructions for ea
 ### Node
 
 Visit Node's website to download the [installer](http://nodejs.org/).
+
+### Webpack
+
+npm install --save-dev webpack
+npm install --global webpack
 
 ### Grunt
 
