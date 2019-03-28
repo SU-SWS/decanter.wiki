@@ -21,8 +21,8 @@ Visit Node's website to download the [installer](http://nodejs.org/).
 
 ### Webpack
 
-npm install --save-dev webpack
-npm install --global webpack
+`npm install --save-dev webpack`
+
 
 ### Grunt
 
