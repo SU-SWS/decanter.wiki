@@ -1,10 +1,3 @@
-# Upgrade
-
-Upgrade from version 4.1.0 to 5.0.0
------------------------------------
-
-### Grid Systems
-
 There are now two grid systems available in this project, one of which is built
 with Flexbox and the other of which is built with CSS Grid. The systems can be
 used jointly or independently of each other, depending on your project's
