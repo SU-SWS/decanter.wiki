@@ -21,7 +21,7 @@ Visit Node's website to download the [installer](http://nodejs.org/).
 
 ### Webpack
 
-`npm install --global webpack`
+`npm install -g webpack`
 
 
 ### Grunt
@@ -73,6 +73,7 @@ Workflow
 Development work is done on a feature branch, which is then peer reviewed and merged into master.
 
 * `cd decanter`
+* `npm run build` to confirm it is building
 * `npm run dev` to start the server and watch task
 * `git checkout master` to ensure that you have the most current branch
 * `git checkout -b [new-branch-name]` to create a new branch on which to work
