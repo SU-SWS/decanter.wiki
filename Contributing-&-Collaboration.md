@@ -1,7 +1,7 @@
 # Contributing to Decanter
 
 This project is meant to be open source and freely shared. If you find something
-broken, confusing, or wrong please first check the issue queue. For new issues
+broken, confusing, or wrong, please first check the issue queue. For new issues
 or feature requests, those that post with patches or pull requests and are
 respectful will be handled first.
 
@@ -71,7 +71,7 @@ commits.
 
 Please adhere to the coding conventions used throughout a project (whitespace,
 accurate comments, etc.) and any other requirements (such as test coverage).
-Linting is preformed on every pull request. Please see STANDARDS.md for more
+Linting is performed on every pull request. Please see STANDARDS.md for more
 information on standards, conventions, and best practices.
 
 Follow this process if you'd like your work considered for inclusion in the
