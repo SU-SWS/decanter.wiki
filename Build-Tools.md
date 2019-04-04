@@ -2,25 +2,25 @@ Webpack is the tool that processes the source SCSS and JS and generates the dist
 
 The following npm scripts are available:
 
-###npm run build 
+### npm run build 
 generates the dev (non-minified) .css and .js for decanter and the styleguide.
 
-###npm run dist 
+### npm run dist 
 Generates the production (minified) .css and .js for Decanter and the Decanter styleguide.
 
-###npm run watch 
+### npm run watch 
 Regenerates the dev (non-minified) .css and .js for Decanter and the Decanter styleguide whenever the source files change.
 
-###npm run styleguide 
+### npm run styleguide 
 Builds the styleguide.
 
-###npm run eslint and npm run sasslint 
+### npm run eslint and npm run sasslint 
 Lint the code.
 
-###npm run start 
+### npm run start 
 Opens a tab in your default browser and loads the Decanter styleguide on port 9000.
 
-###npm run dev 
+### npm run dev 
 This is a shortcut that runs the build, styleguide, watch and start scripts.
 
 
