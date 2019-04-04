@@ -3,11 +3,11 @@ System Requirements
 
 To build and deploy code, you must have the following installed on your system:
 
-* NodeJS
-* Webpack
-* Grunt
-* KSS
-* GIT
+* [NodeJS](https://nodejs.org/en/)
+* [Webpack](https://webpack.js.org/)
+* [Grunt](https://gruntjs.com/)
+* [KSS](https://warpspire.com/kss/)
+* [Git](https://git-scm.com/)
 
 ### Installation
 
