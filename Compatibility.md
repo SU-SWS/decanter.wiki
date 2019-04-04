@@ -5,10 +5,10 @@ Decanter will officially support the latest version and one back of the followin
 - Edge 
 - iOS Safari 
 - OSX Safari
-- Chrome Andriod 
+- Chrome Android 
 - Chrome Desktop
 - FireFox Desktop
-- FireFox Andriod
+- FireFox Android
 
 Limited Support For:
 - IE 11 
@@ -17,7 +17,7 @@ IE 11 will not have pixel perfect compatibility in Decanter. Some sacrifices may
 
 ## SASS Compiler 
 
-Decanter comes bundled with a SASS compiler. Please use the bundled node-sass compiler for development of this product. If you are using other build systems please use at your own discretion. Decanter will not support compass or other ruby based compilers. 
+Decanter comes bundled with a SASS compiler. Please use the bundled node-sass compiler for development of this product. If you are using other build systems please use at your own discretion. Decanter will not support compass or other Ruby-based compilers. 
 
 ## Package Managers
 
