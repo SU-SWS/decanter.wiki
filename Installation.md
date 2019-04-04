@@ -11,7 +11,7 @@ To build and deploy code, you must have the following installed on your system:
 
 ### Installation
 
-These tools need only to be installed globally, so if you already have them installed on your system, you are ready to use or add to the toolset.
+Most of these tools need only to be installed globally, so if you already have them installed on your system, you are ready to use or add to the toolset.
 
 You may refer to the respective links above for installation instructions for each, but below is a brief overview for each as well:
 
