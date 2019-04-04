@@ -24,4 +24,6 @@ Opens a tab in your default browser and loads the Decanter styleguide on port 90
 This is a shortcut that runs the build, styleguide, watch and start scripts.
 
 
+***
+
 **Please note:** Grunt has been mostly deprecated in 5.0.0. Most of the build steps previously performed by grunt are now performed by the npm scripts listed above, several of which invoke webpack. You will want to migrate any integrations you have with grunt over to npm / webpack.
